@@ -1,0 +1,224 @@
+= API Documentation
+:snippets: build/generated-snippets
+:doctype: book
+:source-highlighter: highlightjs
+:toc: left
+:toclevels: 3
+:sectlinks:
+
+== 로그인 API
+
+=== 로그인
+.curl 요청 예시
+include::{snippets}/auth/login/curl-request.adoc[]
+.HTTP 요청
+include::{snippets}/auth/login/http-request.adoc[]
+.HTTPie 요청 예시
+include::{snippets}/auth/login/httpie-request.adoc[]
+.요청 필드 명세
+include::{snippets}/auth/login/request-fields.adoc[]
+.요청 본문
+include::{snippets}/auth/login/request-body.adoc[]
+.HTTP 응답
+include::{snippets}/auth/login/http-response.adoc[]
+.응답 필드 명세
+include::{snippets}/auth/login/response-fields.adoc[]
+.응답 본문
+include::{snippets}/auth/login/response-body.adoc[]
+
+=== 토큰 재발급
+.curl 요청 예시
+include::{snippets}/auth/refresh/curl-request.adoc[]
+.HTTP 요청
+include::{snippets}/auth/refresh/http-request.adoc[]
+.HTTPie 요청 예시
+include::{snippets}/auth/refresh/httpie-request.adoc[]
+.요청 필드 명세
+include::{snippets}/auth/refresh/request-fields.adoc[]
+.요청 본문
+include::{snippets}/auth/refresh/request-body.adoc[]
+.HTTP 응답
+include::{snippets}/auth/refresh/http-response.adoc[]
+.응답 필드 명세
+include::{snippets}/auth/refresh/response-fields.adoc[]
+.응답 본문
+include::{snippets}/auth/refresh/response-body.adoc[]
+
+=== 로그아웃
+.curl 요청 예시
+include::{snippets}/auth/logout/curl-request.adoc[]
+.HTTP 요청
+include::{snippets}/auth/logout/http-request.adoc[]
+.HTTPie 요청 예시
+include::{snippets}/auth/logout/httpie-request.adoc[]
+.요청 필드 명세
+include::{snippets}/auth/logout/request-fields.adoc[]
+.요청 본문
+include::{snippets}/auth/logout/request-body.adoc[]
+.HTTP 응답
+include::{snippets}/auth/logout/http-response.adoc[]
+.응답 필드 명세
+include::{snippets}/auth/logout/response-fields.adoc[]
+.응답 본문
+include::{snippets}/auth/logout/response-body.adoc[]
+
+== 회원 API
+
+=== 회원 목록 조회
+.curl 요청 예시
+include::{snippets}/member/list/curl-request.adoc[]
+.HTTP 요청
+include::{snippets}/member/list/http-request.adoc[]
+.HTTPie 요청 예시
+include::{snippets}/member/list/httpie-request.adoc[]
+.요청 필드 명세
+include::{snippets}/member/list/query-parameters.adoc[]
+.HTTP 응답
+include::{snippets}/member/list/http-response.adoc[]
+.응답 필드 명세
+include::{snippets}/member/list/response-fields.adoc[]
+.응답 본문
+include::{snippets}/member/list/response-body.adoc[]
+
+=== 회원 목록 상세
+.curl 요청 예시
+include::{snippets}/member/detail/curl-request.adoc[]
+.HTTP 요청
+include::{snippets}/member/detail/http-request.adoc[]
+.HTTPie 요청 예시
+include::{snippets}/member/detail/httpie-request.adoc[]
+.URI 경로 변수 (Path Parameters)
+include::{snippets}/member/detail/path-parameters.adoc[]
+.HTTP 응답
+include::{snippets}/member/detail/http-response.adoc[]
+.응답 필드 명세
+include::{snippets}/member/detail/response-fields.adoc[]
+.응답 본문
+include::{snippets}/member/detail/response-body.adoc[]
+
+=== 회원 목록 등록
+.curl 요청 예시
+include::{snippets}/member/create/curl-request.adoc[]
+.HTTP 요청
+include::{snippets}/member/create/http-request.adoc[]
+.HTTPie 요청 예시
+include::{snippets}/member/create/httpie-request.adoc[]
+.요청 필드 명세
+include::{snippets}/member/create/request-fields.adoc[]
+.요청 본문
+include::{snippets}/member/create/request-body.adoc[]
+.HTTP 응답
+include::{snippets}/member/create/http-response.adoc[]
+.응답 필드 명세
+include::{snippets}/member/create/response-fields.adoc[]
+.응답 본문
+include::{snippets}/member/create/response-body.adoc[]
+
+=== 회원 목록 수정
+.curl 요청 예시
+include::{snippets}/member/modify/curl-request.adoc[]
+.HTTP 요청
+include::{snippets}/member/modify/http-request.adoc[]
+.HTTPie 요청 예시
+include::{snippets}/member/modify/httpie-request.adoc[]
+.요청 필드 명세
+include::{snippets}/member/modify/request-body.adoc[]
+.요청 본문
+include::{snippets}/member/create/request-body.adoc[]
+.HTTP 응답
+include::{snippets}/member/modify/http-response.adoc[]
+.응답 필드 명세
+include::{snippets}/member/modify/response-fields.adoc[]
+.응답 본문
+include::{snippets}/member/modify/response-body.adoc[]
+
+== 컨텐츠 API
+
+=== 컨텐츠 목록 조회
+.curl 요청 예시
+include::{snippets}/contents/list/curl-request.adoc[]
+.HTTP 요청
+include::{snippets}/contents/list/http-request.adoc[]
+.HTTPie 요청 예시
+include::{snippets}/contents/list/httpie-request.adoc[]
+.요청 필드 명세
+include::{snippets}/contents/list/query-parameters.adoc[]
+.요청 본문
+include::{snippets}/contents/list/request-fields.adoc[]
+.HTTP 응답
+include::{snippets}/contents/list/http-response.adoc[]
+.응답 필드 명세
+include::{snippets}/contents/list/response-fields.adoc[]
+.응답 본문
+include::{snippets}/contents/list/response-body.adoc[]
+
+
+=== 컨텐츠 목록 상세
+.curl 요청 예시
+include::{snippets}/contents/detail/curl-request.adoc[]
+.HTTP 요청
+include::{snippets}/contents/detail/http-request.adoc[]
+.HTTP 응답
+include::{snippets}/contents/detail/http-response.adoc[]
+.HTTPie 요청 예시
+include::{snippets}/contents/detail/httpie-request.adoc[]
+.URI 경로 변수 (Path Parameters)
+include::{snippets}/contents/detail/path-parameters.adoc[]
+.응답 필드 명세
+include::{snippets}/contents/detail/response-fields.adoc[]
+.응답 본문
+include::{snippets}/contents/detail/response-body.adoc[]
+
+=== 컨텐츠 목록 등록
+.curl 요청 예시
+include::{snippets}/contents/create/curl-request.adoc[]
+.HTTP 요청
+include::{snippets}/contents/create/http-request.adoc[]
+.HTTPie 요청 예시
+include::{snippets}/contents/create/httpie-request.adoc[]
+.요청 필드 명세
+include::{snippets}/contents/create/request-parts.adoc[]
+.요청 본문
+include::{snippets}/contents/create/request-part-data-fields.adoc[]
+.HTTP 응답
+include::{snippets}/contents/create/http-response.adoc[]
+.응답 필드 명세
+include::{snippets}/contents/create/response-fields.adoc[]
+.응답 본문
+include::{snippets}/contents/create/response-body.adoc[]
+
+=== 컨텐츠 목록 수정
+.curl 요청 예시
+include::{snippets}/contents/modify/curl-request.adoc[]
+.HTTP 요청
+include::{snippets}/contents/modify/http-request.adoc[]
+.HTTPie 요청 예시
+include::{snippets}/contents/modify/httpie-request.adoc[]
+.URI 경로 변수 (Path Parameters)
+include::{snippets}/contents/modify/path-parameters.adoc[]
+.요청 필드 명세
+include::{snippets}/contents/modify/request-parts.adoc[]
+.요청 본문
+include::{snippets}/contents/modify/request-part-data-fields.adoc[]
+.HTTP 응답
+include::{snippets}/contents/modify/http-response.adoc[]
+.응답 필드 명세
+include::{snippets}/contents/modify/response-fields.adoc[]
+.응답 본문
+include::{snippets}/contents/modify/response-body.adoc[]
+
+=== 컨텐츠 목록 삭제
+.curl 요청 예시
+include::{snippets}/contents/delete/curl-request.adoc[]
+.HTTP 요청
+include::{snippets}/contents/delete/http-request.adoc[]
+.HTTPie 요청 예시
+include::{snippets}/contents/delete/httpie-request.adoc[]
+.URI 경로 변수 (Path Parameters)
+include::{snippets}/contents/delete/path-parameters.adoc[]
+.HTTP 응답
+include::{snippets}/contents/delete/http-response.adoc[]
+.응답 필드 명세
+include::{snippets}/contents/delete/response-fields.adoc[]
+.응답 본문
+include::{snippets}/contents/delete/response-body.adoc[]
